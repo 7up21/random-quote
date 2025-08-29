@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quote of the Day</title>
+    <style>
+      button:hover {
+        background-color: #008000 !important;
+      }
+    </style>
+  </head>
+  <body style="background-color: #232e41; text-align: center; color: white">
+    <h1 style="font-size: 5rem; font-family: Impact">
+      <strong>Quote of the Day </strong>
+    </h1>
+    <h2 style="font-size: 2.1875rem">
+      Press the button below to recieve a random quote!
+    </h2>
+    <button
+      style="
+        padding-block: 1.875rem;
+        padding-inline: 5.625rem;
+        background-color: blue;
+        color: white;
+      "
+      onclick="randomQuote()"
+    >
+      New Quote
+    </button>
+    <p style="font-size: 2.1875rem" id="quotePhrase"></p>
+    <span style="font-size: 2.1875rem" id="quoteGuy"></span>
+
+    <script src="index.js"></script>
+  </body>
+</html>
